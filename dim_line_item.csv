@@ -1,0 +1,35 @@
+﻿code,desc,group,sign,code_added_by_analyst
+IS_REV_ON,On-Trade,Revenue,Positive,False
+IS_REV_OFF,Off-Trade ,Revenue,Positive,False
+IS_REV_DIG,Digital B2B (eB2B),Revenue,Positive,False
+IS_REV_EXP,Export and Other,Revenue,Positive,False
+IS_REV_GRS,Total Revenue (incl. Excise),Revenue,Positive,False
+IS_EXCISE,Excise Tax Expense,Revenue deduction,Negative,False
+IS_REV_NET,Net Revenue,Revenue,Positive,False
+IS_COGS,Cost of Sales,Cost,Negative,False
+IS_GP,Gross Profit,Subtotal,Positive,False
+IS_OI,Other Income,Other income,Positive,False
+IS_PERS,Personnel Expenses,Operating expense,Negative,False
+IS_MKT,Marketing and Selling Expenses,Operating expense,Negative,False
+IS_DIST,Distribution & Logistics,Operating expense,Negative,True
+IS_GA,General and Administrative,Operating expense,Negative,False
+IS_DA,Depreciation & Amortization,Operating expense,Negative,False
+IS_OPEX,Total Operating Expenses,Subtotal,Negative,False
+IS_IMP,Impairment of PP&E and Goodwill,Operating expense,Negative,False
+IS_EBIT,Operating Profit (EBIT),Subtotal,Positive,False
+IS_ASSOC,Share of Net Profit of Associates & JVs,Financial,Positive,True
+IS_INTINC,Interest Income,Financial,Positive,False
+IS_INTEXP,Interest Expense,Financial,Negative,False
+IS_OFIN,Other Net Finance Income/(Expense),Financial,Positive,False
+IS_EBT,Income Before Taxes,Subtotal,Positive,False
+IS_TAX,Income Tax Expense,Tax,Negative,False
+IS_NICONT,Net Income from Continuing Ops.,Subtotal,Positive,False
+IS_NIDISC,Net Income from Disc. Operations,Subtotal,Positive,False
+IS_NI,Net Income (Total),Subtotal,Positive,False
+IS_MI,Less: Minority Interest,Subtotal,Negative,False
+IS_NISH,Net Income Attrib. to Shareholders,Subtotal,Positive,False
+IS_EPSB,Basic EPS,Per share,Positive,False
+IS_EPSD,Diluted EPS,Per share,Positive,False
+IS_DPS,Dividend Per Share (DPS),Per share,Positive,False
+IS_SHB,Wtd. Avg Shares - Basic (mn),Per share,Positive,True
+IS_SHD,Wtd. Avg Shares - Diluted (mn),Per share,Positive,True

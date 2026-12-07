@@ -1,0 +1,18 @@
+check,max_abs_diff,tolerance,status,failing_years
+Channels sum to Net Revenue,0.0,1.5,PASS,
+Channels sum to Total Revenue (incl excise) [expected FAIL: channels are net],4880.0,1.5,FAIL,"2017,2018,2019,2020,2021,2022,2023,2024"
+Total Revenue + Excise(neg) = Net Revenue,0.0,1.5,PASS,
+Net Revenue + COGS = Gross Profit,0.0,1.5,PASS,
+Opex lines sum to Total Opex (ex impairment),0.0,1.5,PASS,
+EBIT = GP + OI + Opex + Impairment,0.0,1.5,PASS,
+EBT = EBIT + Assoc + IntInc + IntExp + OtherFin,0.0,1.5,PASS,
+NI cont = EBT + Tax,0.0,1.5,PASS,
+NI total = NI cont + Disc ops,0.0,1.5,PASS,
+NI attributable = NI total + Minority(neg),0.0,1.5,PASS,
+Basic EPS = NI attrib / basic shares,0.0048,0.011,PASS,
+Diluted EPS = NI attrib / diluted shares,0.0034,0.011,PASS,
+Product categories (Premium once) sum to Net Revenue,0.0,1.5,PASS,
+Brands sum to Net Revenue (FY17-22 only),0.0,1.5,PASS,
+Restated regions sum to Net Revenue,0.0,1.5,PASS,
+"OPEX DETAIL total = statement Total Opex [FAILS FY20, FY23 - impairment inside]",1050.0,1.5,FAIL,"2020,2023"
+OPEX DETAIL total = Total Opex + Impairment,0.0,1.5,PASS,

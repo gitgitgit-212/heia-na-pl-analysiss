@@ -1,0 +1,273 @@
+﻿code,label,fiscal_year,value_model_eur,value,placeholder,unit,statement_group,sign_convention,is_subtotal,unit_fix,sign_fix,source_row
+IS_REV_ON,On-Trade,2017,9180.0,9180.0,,EUR mn,Revenue,Positive,False,False,False,11
+IS_REV_ON,On-Trade,2018,9330.0,9330.0,,EUR mn,Revenue,Positive,False,False,False,11
+IS_REV_ON,On-Trade,2019,9740.0,9740.0,,EUR mn,Revenue,Positive,False,False,False,11
+IS_REV_ON,On-Trade,2020,5920.0,5920.0,,EUR mn,Revenue,Positive,False,False,False,11
+IS_REV_ON,On-Trade,2021,7350.0,7350.0,,EUR mn,Revenue,Positive,False,False,False,11
+IS_REV_ON,On-Trade,2022,10120.0,10120.0,,EUR mn,Revenue,Positive,False,False,False,11
+IS_REV_ON,On-Trade,2023,10640.0,10640.0,,EUR mn,Revenue,Positive,False,False,False,11
+IS_REV_ON,On-Trade,2024,10410.0,10410.0,,EUR mn,Revenue,Positive,False,False,False,11
+IS_REV_OFF,Off-Trade ,2017,10870.0,10870.0,,EUR mn,Revenue,Positive,False,False,False,12
+IS_REV_OFF,Off-Trade ,2018,11180.0,11180.0,,EUR mn,Revenue,Positive,False,False,False,12
+IS_REV_OFF,Off-Trade ,2019,11890.0,11890.0,,EUR mn,Revenue,Positive,False,False,False,12
+IS_REV_OFF,Off-Trade ,2020,12210.0,12210.0,,EUR mn,Revenue,Positive,False,False,False,12
+IS_REV_OFF,Off-Trade ,2021,12470.0,12470.0,,EUR mn,Revenue,Positive,False,False,False,12
+IS_REV_OFF,Off-Trade ,2022,13940.0,13940.0,,EUR mn,Revenue,Positive,False,False,False,12
+IS_REV_OFF,Off-Trade ,2023,14560.0,14560.0,,EUR mn,Revenue,Positive,False,False,False,12
+IS_REV_OFF,Off-Trade ,2024,14250.0,14250.0,,EUR mn,Revenue,Positive,False,False,False,12
+IS_REV_DIG,Digital B2B (eB2B),2017,120.0,120.0,,EUR mn,Revenue,Positive,False,False,False,13
+IS_REV_DIG,Digital B2B (eB2B),2018,210.0,210.0,,EUR mn,Revenue,Positive,False,False,False,13
+IS_REV_DIG,Digital B2B (eB2B),2019,380.0,380.0,,EUR mn,Revenue,Positive,False,False,False,13
+IS_REV_DIG,Digital B2B (eB2B),2020,640.0,640.0,,EUR mn,Revenue,Positive,False,False,False,13
+IS_REV_DIG,Digital B2B (eB2B),2021,930.0,930.0,,EUR mn,Revenue,Positive,False,False,False,13
+IS_REV_DIG,Digital B2B (eB2B),2022,1290.0,1290.0,,EUR mn,Revenue,Positive,False,False,False,13
+IS_REV_DIG,Digital B2B (eB2B),2023,1610.0,1610.0,,EUR mn,Revenue,Positive,False,False,False,13
+IS_REV_DIG,Digital B2B (eB2B),2024,1820.0,1820.0,,EUR mn,Revenue,Positive,False,False,False,13
+IS_REV_EXP,Export and Other,2017,1710.0,1710.0,,EUR mn,Revenue,Positive,False,False,False,14
+IS_REV_EXP,Export and Other,2018,1750.0,1750.0,,EUR mn,Revenue,Positive,False,False,False,14
+IS_REV_EXP,Export and Other,2019,1960.0,1960.0,,EUR mn,Revenue,Positive,False,True,False,14
+IS_REV_EXP,Export and Other,2020,950.0,950.0,,EUR mn,Revenue,Positive,False,False,False,14
+IS_REV_EXP,Export and Other,2021,1190.0,1190.0,,EUR mn,Revenue,Positive,False,False,False,14
+IS_REV_EXP,Export and Other,2022,1500.0,1500.0,,EUR mn,Revenue,Positive,False,False,False,14
+IS_REV_EXP,Export and Other,2023,1400.0,1400.0,,EUR mn,Revenue,Positive,False,False,False,14
+IS_REV_EXP,Export and Other,2024,1160.0,1160.0,,EUR mn,Revenue,Positive,False,False,False,14
+IS_REV_GRS,Total Revenue (incl. Excise),2017,25790.0,25790.0,,EUR mn,Revenue,Positive,True,False,False,15
+IS_REV_GRS,Total Revenue (incl. Excise),2018,26490.0,26490.0,,EUR mn,Revenue,Positive,True,False,False,15
+IS_REV_GRS,Total Revenue (incl. Excise),2019,28200.0,28200.0,,EUR mn,Revenue,Positive,True,False,False,15
+IS_REV_GRS,Total Revenue (incl. Excise),2020,23360.0,23360.0,,EUR mn,Revenue,Positive,True,False,False,15
+IS_REV_GRS,Total Revenue (incl. Excise),2021,25950.0,25950.0,,EUR mn,Revenue,Positive,True,False,False,15
+IS_REV_GRS,Total Revenue (incl. Excise),2022,31480.0,31480.0,,EUR mn,Revenue,Positive,True,False,False,15
+IS_REV_GRS,Total Revenue (incl. Excise),2023,33090.0,33090.0,,EUR mn,Revenue,Positive,True,False,False,15
+IS_REV_GRS,Total Revenue (incl. Excise),2024,32430.0,32430.0,,EUR mn,Revenue,Positive,True,False,False,15
+IS_EXCISE,Excise Tax Expense,2017,-3910.0,-3910.0,,EUR mn,Revenue deduction,Negative,False,False,True,16
+IS_EXCISE,Excise Tax Expense,2018,-4020.0,-4020.0,,EUR mn,Revenue deduction,Negative,False,False,True,16
+IS_EXCISE,Excise Tax Expense,2019,-4230.0,-4230.0,,EUR mn,Revenue deduction,Negative,False,False,True,16
+IS_EXCISE,Excise Tax Expense,2020,-3640.0,-3640.0,,EUR mn,Revenue deduction,Negative,False,False,True,16
+IS_EXCISE,Excise Tax Expense,2021,-4010.0,-4010.0,,EUR mn,Revenue deduction,Negative,False,False,True,16
+IS_EXCISE,Excise Tax Expense,2022,-4630.0,-4630.0,,EUR mn,Revenue deduction,Negative,False,False,True,16
+IS_EXCISE,Excise Tax Expense,2023,-4880.0,-4880.0,,EUR mn,Revenue deduction,Negative,False,False,True,16
+IS_EXCISE,Excise Tax Expense,2024,-4790.0,-4790.0,,EUR mn,Revenue deduction,Negative,False,False,True,16
+IS_REV_NET,Net Revenue,2017,21880.0,21880.0,,EUR mn,Revenue,Positive,True,False,False,17
+IS_REV_NET,Net Revenue,2018,22470.0,22470.0,,EUR mn,Revenue,Positive,True,False,False,17
+IS_REV_NET,Net Revenue,2019,23970.0,23970.0,,EUR mn,Revenue,Positive,True,False,False,17
+IS_REV_NET,Net Revenue,2020,19720.0,19720.0,,EUR mn,Revenue,Positive,True,False,False,17
+IS_REV_NET,Net Revenue,2021,21940.0,21940.0,,EUR mn,Revenue,Positive,True,False,False,17
+IS_REV_NET,Net Revenue,2022,26850.0,26850.0,,EUR mn,Revenue,Positive,True,False,False,17
+IS_REV_NET,Net Revenue,2023,28210.0,28210.0,,EUR mn,Revenue,Positive,True,False,False,17
+IS_REV_NET,Net Revenue,2024,27640.0,27640.0,,EUR mn,Revenue,Positive,True,False,False,17
+IS_COGS,Cost of Sales,2017,-10546.0,-10546.0,,EUR mn,Cost,Negative,False,False,False,21
+IS_COGS,Cost of Sales,2018,-10763.0,-10763.0,,EUR mn,Cost,Negative,False,False,False,21
+IS_COGS,Cost of Sales,2019,-11362.0,-11362.0,,EUR mn,Cost,Negative,False,False,False,21
+IS_COGS,Cost of Sales,2020,-9880.0,-9880.0,,EUR mn,Cost,Negative,False,False,False,21
+IS_COGS,Cost of Sales,2021,-10707.0,-10707.0,,EUR mn,Cost,Negative,False,False,False,21
+IS_COGS,Cost of Sales,2022,-14123.0,-14123.0,,EUR mn,Cost,Negative,False,False,False,21
+IS_COGS,Cost of Sales,2023,-14697.0,-14697.0,,EUR mn,Cost,Negative,False,False,False,21
+IS_COGS,Cost of Sales,2024,-14013.0,-14013.0,,EUR mn,Cost,Negative,False,False,False,21
+IS_GP,Gross Profit,2017,11334.0,11334.0,,EUR mn,Subtotal,Positive,True,False,False,22
+IS_GP,Gross Profit,2018,11707.0,11707.0,,EUR mn,Subtotal,Positive,True,False,False,22
+IS_GP,Gross Profit,2019,12608.0,12608.0,,EUR mn,Subtotal,Positive,True,False,False,22
+IS_GP,Gross Profit,2020,9840.0,9840.0,,EUR mn,Subtotal,Positive,True,False,False,22
+IS_GP,Gross Profit,2021,11233.0,11233.0,,EUR mn,Subtotal,Positive,True,False,False,22
+IS_GP,Gross Profit,2022,12727.0,12727.0,,EUR mn,Subtotal,Positive,True,False,False,22
+IS_GP,Gross Profit,2023,13513.0,13513.0,,EUR mn,Subtotal,Positive,True,False,False,22
+IS_GP,Gross Profit,2024,13627.0,13627.0,,EUR mn,Subtotal,Positive,True,False,False,22
+IS_OI,Other Income,2017,85.0,85.0,,EUR mn,Other income,Positive,False,False,False,25
+IS_OI,Other Income,2018,92.0,92.0,,EUR mn,Other income,Positive,False,False,False,25
+IS_OI,Other Income,2019,110.0,110.0,,EUR mn,Other income,Positive,False,False,False,25
+IS_OI,Other Income,2020,64.0,64.0,,EUR mn,Other income,Positive,False,False,False,25
+IS_OI,Other Income,2021,140.0,140.0,,EUR mn,Other income,Positive,False,False,False,25
+IS_OI,Other Income,2022,96.0,96.0,,EUR mn,Other income,Positive,False,False,False,25
+IS_OI,Other Income,2023,88.0,88.0,,EUR mn,Other income,Positive,False,False,False,25
+IS_OI,Other Income,2024,120.0,120.0,,EUR mn,Other income,Positive,False,False,False,25
+IS_PERS,Personnel Expenses,2017,-2550.0,-2550.0,,EUR mn,Operating expense,Negative,False,False,False,27
+IS_PERS,Personnel Expenses,2018,-2630.0,-2630.0,,EUR mn,Operating expense,Negative,False,False,False,27
+IS_PERS,Personnel Expenses,2019,-2750.0,-2750.0,,EUR mn,Operating expense,Negative,False,False,False,27
+IS_PERS,Personnel Expenses,2020,-2700.0,-2700.0,,EUR mn,Operating expense,Negative,False,False,False,27
+IS_PERS,Personnel Expenses,2021,-2770.0,-2770.0,,EUR mn,Operating expense,Negative,False,False,False,27
+IS_PERS,Personnel Expenses,2022,-2990.0,-2990.0,,EUR mn,Operating expense,Negative,False,False,False,27
+IS_PERS,Personnel Expenses,2023,-3210.0,-3210.0,,EUR mn,Operating expense,Negative,False,False,False,27
+IS_PERS,Personnel Expenses,2024,-3260.0,-3260.0,,EUR mn,Operating expense,Negative,False,False,False,27
+IS_MKT,Marketing and Selling Expenses,2017,-2580.0,-2580.0,,EUR mn,Operating expense,Negative,False,False,False,28
+IS_MKT,Marketing and Selling Expenses,2018,-2690.0,-2690.0,,EUR mn,Operating expense,Negative,False,False,False,28
+IS_MKT,Marketing and Selling Expenses,2019,-2860.0,-2860.0,,EUR mn,Operating expense,Negative,False,False,False,28
+IS_MKT,Marketing and Selling Expenses,2020,-1930.0,-1930.0,,EUR mn,Operating expense,Negative,False,False,False,28
+IS_MKT,Marketing and Selling Expenses,2021,-2330.0,-2330.0,,EUR mn,Operating expense,Negative,False,False,False,28
+IS_MKT,Marketing and Selling Expenses,2022,-2950.0,-2950.0,,EUR mn,Operating expense,Negative,False,False,False,28
+IS_MKT,Marketing and Selling Expenses,2023,-3170.0,-3170.0,,EUR mn,Operating expense,Negative,False,False,False,28
+IS_MKT,Marketing and Selling Expenses,2024,-3150.0,-3150.0,,EUR mn,Operating expense,Negative,False,False,False,28
+IS_DIST,Distribution & Logistics,2017,-1350.0,-1350.0,,EUR mn,Operating expense,Negative,False,False,False,29
+IS_DIST,Distribution & Logistics,2018,-1410.0,-1410.0,,EUR mn,Operating expense,Negative,False,False,False,29
+IS_DIST,Distribution & Logistics,2019,-1520.0,-1520.0,,EUR mn,Operating expense,Negative,False,False,False,29
+IS_DIST,Distribution & Logistics,2020,-1390.0,-1390.0,,EUR mn,Operating expense,Negative,False,False,False,29
+IS_DIST,Distribution & Logistics,2021,-1560.0,-1560.0,,EUR mn,Operating expense,Negative,False,False,False,29
+IS_DIST,Distribution & Logistics,2022,-2040.0,-2040.0,,EUR mn,Operating expense,Negative,False,False,False,29
+IS_DIST,Distribution & Logistics,2023,-2210.0,-2210.0,,EUR mn,Operating expense,Negative,False,False,False,29
+IS_DIST,Distribution & Logistics,2024,-2140.0,-2140.0,,EUR mn,Operating expense,Negative,False,False,False,29
+IS_GA,General and Administrative,2017,-680.0,-680.0,,EUR mn,Operating expense,Negative,False,False,False,30
+IS_GA,General and Administrative,2018,-700.0,-700.0,,EUR mn,Operating expense,Negative,False,False,False,30
+IS_GA,General and Administrative,2019,-720.0,-720.0,,EUR mn,Operating expense,Negative,False,False,False,30
+IS_GA,General and Administrative,2020,-690.0,-690.0,,EUR mn,Operating expense,Negative,False,False,False,30
+IS_GA,General and Administrative,2021,-730.0,-730.0,,EUR mn,Operating expense,Negative,False,False,False,30
+IS_GA,General and Administrative,2022,-860.0,-860.0,,EUR mn,Operating expense,Negative,False,False,False,30
+IS_GA,General and Administrative,2023,-930.0,-930.0,,EUR mn,Operating expense,Negative,False,False,False,30
+IS_GA,General and Administrative,2024,-910.0,-910.0,,EUR mn,Operating expense,Negative,False,False,False,30
+IS_DA,Depreciation & Amortization,2017,-1290.0,-1290.0,,EUR mn,Operating expense,Negative,False,False,False,31
+IS_DA,Depreciation & Amortization,2018,-1330.0,-1330.0,,EUR mn,Operating expense,Negative,False,False,False,31
+IS_DA,Depreciation & Amortization,2019,-1580.0,-1580.0,,EUR mn,Operating expense,Negative,False,False,False,31
+IS_DA,Depreciation & Amortization,2020,-1610.0,-1610.0,,EUR mn,Operating expense,Negative,False,False,False,31
+IS_DA,Depreciation & Amortization,2021,-1640.0,-1640.0,,EUR mn,Operating expense,Negative,False,False,False,31
+IS_DA,Depreciation & Amortization,2022,-1720.0,-1720.0,,EUR mn,Operating expense,Negative,False,False,False,31
+IS_DA,Depreciation & Amortization,2023,-1830.0,-1830.0,,EUR mn,Operating expense,Negative,False,False,False,31
+IS_DA,Depreciation & Amortization,2024,-1880.0,-1880.0,,EUR mn,Operating expense,Negative,False,False,False,31
+IS_OPEX,Total Operating Expenses,2017,-8450.0,-8450.0,,EUR mn,Subtotal,Negative,True,False,False,32
+IS_OPEX,Total Operating Expenses,2018,-8760.0,-8760.0,,EUR mn,Subtotal,Negative,True,False,False,32
+IS_OPEX,Total Operating Expenses,2019,-9430.0,-9430.0,,EUR mn,Subtotal,Negative,True,False,False,32
+IS_OPEX,Total Operating Expenses,2020,-8320.0,-8320.0,,EUR mn,Subtotal,Negative,True,False,False,32
+IS_OPEX,Total Operating Expenses,2021,-9030.0,-9030.0,,EUR mn,Subtotal,Negative,True,False,False,32
+IS_OPEX,Total Operating Expenses,2022,-10560.0,-10560.0,,EUR mn,Subtotal,Negative,True,False,False,32
+IS_OPEX,Total Operating Expenses,2023,-11350.0,-11350.0,,EUR mn,Subtotal,Negative,True,False,False,32
+IS_OPEX,Total Operating Expenses,2024,-11340.0,-11340.0,,EUR mn,Subtotal,Negative,True,False,False,32
+IS_IMP,Impairment of PP&E and Goodwill,2017,0.0,0.0,NIL,EUR mn,Operating expense,Negative,False,False,False,33
+IS_IMP,Impairment of PP&E and Goodwill,2018,0.0,0.0,NIL,EUR mn,Operating expense,Negative,False,False,False,33
+IS_IMP,Impairment of PP&E and Goodwill,2019,0.0,0.0,NIL,EUR mn,Operating expense,Negative,False,False,False,33
+IS_IMP,Impairment of PP&E and Goodwill,2020,-900.0,-900.0,,EUR mn,Operating expense,Negative,False,False,False,33
+IS_IMP,Impairment of PP&E and Goodwill,2021,0.0,0.0,NIL,EUR mn,Operating expense,Negative,False,False,False,33
+IS_IMP,Impairment of PP&E and Goodwill,2022,0.0,0.0,NIL,EUR mn,Operating expense,Negative,False,False,False,33
+IS_IMP,Impairment of PP&E and Goodwill,2023,-1050.0,-1050.0,,EUR mn,Operating expense,Negative,False,False,False,33
+IS_IMP,Impairment of PP&E and Goodwill,2024,0.0,0.0,NIL,EUR mn,Operating expense,Negative,False,False,False,33
+IS_EBIT,Operating Profit (EBIT),2017,2969.0,2969.0,,EUR mn,Subtotal,Positive,True,False,False,34
+IS_EBIT,Operating Profit (EBIT),2018,3039.0,3039.0,,EUR mn,Subtotal,Positive,True,False,False,34
+IS_EBIT,Operating Profit (EBIT),2019,3288.0,3288.0,,EUR mn,Subtotal,Positive,True,False,False,34
+IS_EBIT,Operating Profit (EBIT),2020,684.0,684.0,,EUR mn,Subtotal,Positive,True,False,False,34
+IS_EBIT,Operating Profit (EBIT),2021,2343.0,2343.0,,EUR mn,Subtotal,Positive,True,False,False,34
+IS_EBIT,Operating Profit (EBIT),2022,2263.0,2263.0,,EUR mn,Subtotal,Positive,True,False,False,34
+IS_EBIT,Operating Profit (EBIT),2023,1201.0,1201.0,,EUR mn,Subtotal,Positive,True,False,False,34
+IS_EBIT,Operating Profit (EBIT),2024,2407.0,2407.0,,EUR mn,Subtotal,Positive,True,False,False,34
+IS_ASSOC,Share of Net Profit of Associates & JVs,2017,210.0,210.0,,EUR mn,Financial,Positive,False,False,False,37
+IS_ASSOC,Share of Net Profit of Associates & JVs,2018,225.0,225.0,,EUR mn,Financial,Positive,False,False,False,37
+IS_ASSOC,Share of Net Profit of Associates & JVs,2019,240.0,240.0,,EUR mn,Financial,Positive,False,False,False,37
+IS_ASSOC,Share of Net Profit of Associates & JVs,2020,40.0,40.0,,EUR mn,Financial,Positive,False,False,False,37
+IS_ASSOC,Share of Net Profit of Associates & JVs,2021,180.0,180.0,,EUR mn,Financial,Positive,False,False,False,37
+IS_ASSOC,Share of Net Profit of Associates & JVs,2022,230.0,230.0,,EUR mn,Financial,Positive,False,False,False,37
+IS_ASSOC,Share of Net Profit of Associates & JVs,2023,150.0,150.0,,EUR mn,Financial,Positive,False,False,False,37
+IS_ASSOC,Share of Net Profit of Associates & JVs,2024,205.0,205.0,,EUR mn,Financial,Positive,False,False,False,37
+IS_INTINC,Interest Income,2017,58.0,58.0,,EUR mn,Financial,Positive,False,False,False,38
+IS_INTINC,Interest Income,2018,62.0,62.0,,EUR mn,Financial,Positive,False,False,False,38
+IS_INTINC,Interest Income,2019,66.0,66.0,,EUR mn,Financial,Positive,False,False,False,38
+IS_INTINC,Interest Income,2020,48.0,48.0,,EUR mn,Financial,Positive,False,False,False,38
+IS_INTINC,Interest Income,2021,52.0,52.0,,EUR mn,Financial,Positive,False,False,False,38
+IS_INTINC,Interest Income,2022,88.0,88.0,,EUR mn,Financial,Positive,False,False,False,38
+IS_INTINC,Interest Income,2023,142.0,142.0,,EUR mn,Financial,Positive,False,False,False,38
+IS_INTINC,Interest Income,2024,156.0,156.0,,EUR mn,Financial,Positive,False,False,False,38
+IS_INTEXP,Interest Expense,2017,-480.0,-480.0,,EUR mn,Financial,Negative,False,False,False,39
+IS_INTEXP,Interest Expense,2018,-470.0,-470.0,,EUR mn,Financial,Negative,False,False,False,39
+IS_INTEXP,Interest Expense,2019,-520.0,-520.0,,EUR mn,Financial,Negative,False,False,False,39
+IS_INTEXP,Interest Expense,2020,-515.0,-515.0,,EUR mn,Financial,Negative,False,False,False,39
+IS_INTEXP,Interest Expense,2021,-490.0,-490.0,,EUR mn,Financial,Negative,False,False,False,39
+IS_INTEXP,Interest Expense,2022,-525.0,-525.0,,EUR mn,Financial,Negative,False,False,False,39
+IS_INTEXP,Interest Expense,2023,-690.0,-690.0,,EUR mn,Financial,Negative,False,False,False,39
+IS_INTEXP,Interest Expense,2024,-760.0,-760.0,,EUR mn,Financial,Negative,False,False,False,39
+IS_OFIN,Other Net Finance Income/(Expense),2017,-60.0,-60.0,,EUR mn,Financial,Positive,False,False,False,40
+IS_OFIN,Other Net Finance Income/(Expense),2018,-40.0,-40.0,,EUR mn,Financial,Positive,False,False,False,40
+IS_OFIN,Other Net Finance Income/(Expense),2019,-90.0,-90.0,,EUR mn,Financial,Positive,False,False,False,40
+IS_OFIN,Other Net Finance Income/(Expense),2020,-60.0,-60.0,,EUR mn,Financial,Positive,False,False,False,40
+IS_OFIN,Other Net Finance Income/(Expense),2021,-150.0,-150.0,,EUR mn,Financial,Positive,False,False,False,40
+IS_OFIN,Other Net Finance Income/(Expense),2022,-420.0,-420.0,,EUR mn,Financial,Positive,False,False,False,40
+IS_OFIN,Other Net Finance Income/(Expense),2023,-610.0,-610.0,,EUR mn,Financial,Positive,False,False,False,40
+IS_OFIN,Other Net Finance Income/(Expense),2024,-380.0,-380.0,,EUR mn,Financial,Positive,False,False,False,40
+IS_EBT,Income Before Taxes,2017,2697.0,2697.0,,EUR mn,Subtotal,Positive,True,False,False,41
+IS_EBT,Income Before Taxes,2018,2816.0,2816.0,,EUR mn,Subtotal,Positive,True,False,False,41
+IS_EBT,Income Before Taxes,2019,2984.0,2984.0,,EUR mn,Subtotal,Positive,True,False,False,41
+IS_EBT,Income Before Taxes,2020,197.0,197.0,,EUR mn,Subtotal,Positive,True,False,False,41
+IS_EBT,Income Before Taxes,2021,1935.0,1935.0,,EUR mn,Subtotal,Positive,True,False,False,41
+IS_EBT,Income Before Taxes,2022,1636.0,1636.0,,EUR mn,Subtotal,Positive,True,False,False,41
+IS_EBT,Income Before Taxes,2023,193.0,193.0,,EUR mn,Subtotal,Positive,True,False,False,41
+IS_EBT,Income Before Taxes,2024,1628.0,1628.0,,EUR mn,Subtotal,Positive,True,False,False,41
+IS_TAX,Income Tax Expense,2017,-715.0,-715.0,,EUR mn,Tax,Negative,False,False,False,42
+IS_TAX,Income Tax Expense,2018,-738.0,-738.0,,EUR mn,Tax,Negative,False,False,False,42
+IS_TAX,Income Tax Expense,2019,-770.0,-770.0,,EUR mn,Tax,Negative,False,False,False,42
+IS_TAX,Income Tax Expense,2020,-272.0,-272.0,,EUR mn,Tax,Negative,False,False,False,42
+IS_TAX,Income Tax Expense,2021,-524.0,-524.0,,EUR mn,Tax,Negative,False,False,False,42
+IS_TAX,Income Tax Expense,2022,-466.0,-466.0,,EUR mn,Tax,Negative,False,False,False,42
+IS_TAX,Income Tax Expense,2023,-91.0,-91.0,,EUR mn,Tax,Negative,False,False,False,42
+IS_TAX,Income Tax Expense,2024,-449.0,-449.0,,EUR mn,Tax,Negative,False,False,False,42
+IS_NICONT,Net Income from Continuing Ops.,2017,1982.0,1982.0,,EUR mn,Subtotal,Positive,True,False,False,44
+IS_NICONT,Net Income from Continuing Ops.,2018,2078.0,2078.0,,EUR mn,Subtotal,Positive,True,False,False,44
+IS_NICONT,Net Income from Continuing Ops.,2019,2214.0,2214.0,,EUR mn,Subtotal,Positive,True,False,False,44
+IS_NICONT,Net Income from Continuing Ops.,2020,-75.0,-75.0,,EUR mn,Subtotal,Positive,True,False,False,44
+IS_NICONT,Net Income from Continuing Ops.,2021,1411.0,1411.0,,EUR mn,Subtotal,Positive,True,False,False,44
+IS_NICONT,Net Income from Continuing Ops.,2022,1170.0,1170.0,,EUR mn,Subtotal,Positive,True,False,False,44
+IS_NICONT,Net Income from Continuing Ops.,2023,102.0,102.0,,EUR mn,Subtotal,Positive,True,False,False,44
+IS_NICONT,Net Income from Continuing Ops.,2024,1179.0,1179.0,,EUR mn,Subtotal,Positive,True,False,False,44
+IS_NIDISC,Net Income from Disc. Operations,2017,0.0,,NA,EUR mn,Subtotal,Positive,True,False,False,45
+IS_NIDISC,Net Income from Disc. Operations,2018,0.0,0.0,NIL,EUR mn,Subtotal,Positive,True,False,False,45
+IS_NIDISC,Net Income from Disc. Operations,2019,0.0,,NA,EUR mn,Subtotal,Positive,True,False,False,45
+IS_NIDISC,Net Income from Disc. Operations,2020,0.0,0.0,NIL,EUR mn,Subtotal,Positive,True,False,False,45
+IS_NIDISC,Net Income from Disc. Operations,2021,0.0,0.0,NIL,EUR mn,Subtotal,Positive,True,False,False,45
+IS_NIDISC,Net Income from Disc. Operations,2022,85.0,85.0,,EUR mn,Subtotal,Positive,True,False,False,45
+IS_NIDISC,Net Income from Disc. Operations,2023,-310.0,-310.0,,EUR mn,Subtotal,Positive,True,False,False,45
+IS_NIDISC,Net Income from Disc. Operations,2024,0.0,,NA,EUR mn,Subtotal,Positive,True,False,False,45
+IS_NI,Net Income (Total),2017,1982.0,1982.0,,EUR mn,Subtotal,Positive,True,False,False,46
+IS_NI,Net Income (Total),2018,2078.0,2078.0,,EUR mn,Subtotal,Positive,True,False,False,46
+IS_NI,Net Income (Total),2019,2214.0,2214.0,,EUR mn,Subtotal,Positive,True,False,False,46
+IS_NI,Net Income (Total),2020,-75.0,-75.0,,EUR mn,Subtotal,Positive,True,False,False,46
+IS_NI,Net Income (Total),2021,1411.0,1411.0,,EUR mn,Subtotal,Positive,True,False,False,46
+IS_NI,Net Income (Total),2022,1255.0,1255.0,,EUR mn,Subtotal,Positive,True,False,False,46
+IS_NI,Net Income (Total),2023,-208.0,-208.0,,EUR mn,Subtotal,Positive,True,False,False,46
+IS_NI,Net Income (Total),2024,1179.0,1179.0,,EUR mn,Subtotal,Positive,True,False,False,46
+IS_MI,Less: Minority Interest,2017,-195.0,-195.0,,EUR mn,Subtotal,Negative,True,False,False,47
+IS_MI,Less: Minority Interest,2018,-210.0,-210.0,,EUR mn,Subtotal,Negative,True,False,False,47
+IS_MI,Less: Minority Interest,2019,-225.0,-225.0,,EUR mn,Subtotal,Negative,True,False,False,47
+IS_MI,Less: Minority Interest,2020,-120.0,-120.0,,EUR mn,Subtotal,Negative,True,False,False,47
+IS_MI,Less: Minority Interest,2021,-185.0,-185.0,,EUR mn,Subtotal,Negative,True,False,False,47
+IS_MI,Less: Minority Interest,2022,-240.0,-240.0,,EUR mn,Subtotal,Negative,True,False,False,47
+IS_MI,Less: Minority Interest,2023,-205.0,-205.0,,EUR mn,Subtotal,Negative,True,False,False,47
+IS_MI,Less: Minority Interest,2024,-230.0,-230.0,,EUR mn,Subtotal,Negative,True,False,False,47
+IS_NISH,Net Income Attrib. to Shareholders,2017,1787.0,1787.0,,EUR mn,Subtotal,Positive,True,False,False,48
+IS_NISH,Net Income Attrib. to Shareholders,2018,1868.0,1868.0,,EUR mn,Subtotal,Positive,True,False,False,48
+IS_NISH,Net Income Attrib. to Shareholders,2019,1989.0,1989.0,,EUR mn,Subtotal,Positive,True,False,False,48
+IS_NISH,Net Income Attrib. to Shareholders,2020,-195.0,-195.0,,EUR mn,Subtotal,Positive,True,False,False,48
+IS_NISH,Net Income Attrib. to Shareholders,2021,1226.0,1226.0,,EUR mn,Subtotal,Positive,True,False,False,48
+IS_NISH,Net Income Attrib. to Shareholders,2022,1015.0,1015.0,,EUR mn,Subtotal,Positive,True,False,False,48
+IS_NISH,Net Income Attrib. to Shareholders,2023,-413.0,-413.0,,EUR mn,Subtotal,Positive,True,False,False,48
+IS_NISH,Net Income Attrib. to Shareholders,2024,949.0,949.0,,EUR mn,Subtotal,Positive,True,False,False,48
+IS_EPSB,Basic EPS,2017,3.1,3.1,,EUR per share,Per share,Positive,False,False,False,50
+IS_EPSB,Basic EPS,2018,3.25,3.25,,EUR per share,Per share,Positive,False,False,False,50
+IS_EPSB,Basic EPS,2019,3.46,3.46,,EUR per share,Per share,Positive,False,False,False,50
+IS_EPSB,Basic EPS,2020,-0.34,-0.34,,EUR per share,Per share,Positive,False,False,False,50
+IS_EPSB,Basic EPS,2021,2.13,2.13,,EUR per share,Per share,Positive,False,False,False,50
+IS_EPSB,Basic EPS,2022,1.76,1.76,,EUR per share,Per share,Positive,False,False,False,50
+IS_EPSB,Basic EPS,2023,-0.72,-0.72,,EUR per share,Per share,Positive,False,False,False,50
+IS_EPSB,Basic EPS,2024,1.69,1.69,,EUR per share,Per share,Positive,False,False,False,50
+IS_EPSD,Diluted EPS,2017,3.1,3.1,,EUR per share,Per share,Positive,False,False,False,51
+IS_EPSD,Diluted EPS,2018,3.24,3.24,,EUR per share,Per share,Positive,False,False,False,51
+IS_EPSD,Diluted EPS,2019,3.45,3.45,,EUR per share,Per share,Positive,False,False,False,51
+IS_EPSD,Diluted EPS,2020,-0.34,-0.34,,EUR per share,Per share,Positive,False,False,False,51
+IS_EPSD,Diluted EPS,2021,2.13,2.13,,EUR per share,Per share,Positive,False,False,False,51
+IS_EPSD,Diluted EPS,2022,1.76,1.76,,EUR per share,Per share,Positive,False,False,False,51
+IS_EPSD,Diluted EPS,2023,-0.72,-0.72,,EUR per share,Per share,Positive,False,False,False,51
+IS_EPSD,Diluted EPS,2024,1.69,1.69,,EUR per share,Per share,Positive,False,False,False,51
+IS_SHB,Wtd. Avg Shares - Basic (mn),2017,575.6,575.6,,mn shares,Per share,Positive,False,False,False,52
+IS_SHB,Wtd. Avg Shares - Basic (mn),2018,575.5,575.5,,mn shares,Per share,Positive,False,False,False,52
+IS_SHB,Wtd. Avg Shares - Basic (mn),2019,575.4,575.4,,mn shares,Per share,Positive,False,False,False,52
+IS_SHB,Wtd. Avg Shares - Basic (mn),2020,575.3,575.3,,mn shares,Per share,Positive,False,False,False,52
+IS_SHB,Wtd. Avg Shares - Basic (mn),2021,575.4,575.4,,mn shares,Per share,Positive,False,False,False,52
+IS_SHB,Wtd. Avg Shares - Basic (mn),2022,575.2,575.2,,mn shares,Per share,Positive,False,False,False,52
+IS_SHB,Wtd. Avg Shares - Basic (mn),2023,569.8,569.8,,mn shares,Per share,Positive,False,False,False,52
+IS_SHB,Wtd. Avg Shares - Basic (mn),2024,561.4,561.4,,mn shares,Per share,Positive,False,False,False,52
+IS_SHD,Wtd. Avg Shares - Diluted (mn),2017,577.0,577.0,,mn shares,Per share,Positive,False,False,False,53
+IS_SHD,Wtd. Avg Shares - Diluted (mn),2018,576.9,576.9,,mn shares,Per share,Positive,False,False,False,53
+IS_SHD,Wtd. Avg Shares - Diluted (mn),2019,576.7,576.7,,mn shares,Per share,Positive,False,False,False,53
+IS_SHD,Wtd. Avg Shares - Diluted (mn),2020,576.4,576.4,,mn shares,Per share,Positive,False,False,False,53
+IS_SHD,Wtd. Avg Shares - Diluted (mn),2021,576.5,576.5,,mn shares,Per share,Positive,False,False,False,53
+IS_SHD,Wtd. Avg Shares - Diluted (mn),2022,576.3,576.3,,mn shares,Per share,Positive,False,False,False,53
+IS_SHD,Wtd. Avg Shares - Diluted (mn),2023,570.9,570.9,,mn shares,Per share,Positive,False,False,False,53
+IS_SHD,Wtd. Avg Shares - Diluted (mn),2024,562.5,562.5,,mn shares,Per share,Positive,False,False,False,53
+IS_DPS,Dividend Per Share (DPS),2017,1.47,1.47,,EUR per share,Per share,Positive,False,False,False,54
+IS_DPS,Dividend Per Share (DPS),2018,1.6,1.6,,EUR per share,Per share,Positive,False,False,False,54
+IS_DPS,Dividend Per Share (DPS),2019,1.68,1.68,,EUR per share,Per share,Positive,False,False,False,54
+IS_DPS,Dividend Per Share (DPS),2020,0.7,0.7,,EUR per share,Per share,Positive,False,False,False,54
+IS_DPS,Dividend Per Share (DPS),2021,1.24,1.24,,EUR per share,Per share,Positive,False,False,False,54
+IS_DPS,Dividend Per Share (DPS),2022,1.73,1.73,,EUR per share,Per share,Positive,False,False,False,54
+IS_DPS,Dividend Per Share (DPS),2023,1.73,1.73,,EUR per share,Per share,Positive,False,False,False,54
+IS_DPS,Dividend Per Share (DPS),2024,1.86,1.86,,EUR per share,Per share,Positive,False,False,False,54

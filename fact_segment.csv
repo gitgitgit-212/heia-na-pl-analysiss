@@ -1,0 +1,129 @@
+﻿dimension,code,member,fiscal_year,value,placeholder,is_total,source_row
+Product category,SEG_P_PREM,Premium,2017,7461.0,,False,7
+Product category,SEG_P_PREM,Premium,2018,7909.0,,False,7
+Product category,SEG_P_PREM,Premium,2019,8749.0,,False,7
+Product category,SEG_P_PREM,Premium,2020,7316.0,,False,7
+Product category,SEG_P_PREM,Premium,2021,8381.0,,False,7
+Product category,SEG_P_PREM,Premium,2022,10552.0,,False,7
+Product category,SEG_P_PREM,Premium,2023,11340.0,,False,7
+Product category,SEG_P_PREM,Premium,2024,11388.0,,False,7
+Product category,SEG_P_MAIN,Mainstream,2017,12866.0,,False,8
+Product category,SEG_P_MAIN,Mainstream,2018,12876.0,,False,8
+Product category,SEG_P_MAIN,Mainstream,2019,13303.0,,False,8
+Product category,SEG_P_MAIN,Mainstream,2020,10669.0,,False,8
+Product category,SEG_P_MAIN,Mainstream,2021,11497.0,,False,8
+Product category,SEG_P_MAIN,Mainstream,2022,13613.0,,False,8
+Product category,SEG_P_MAIN,Mainstream,2023,13880.0,,False,8
+Product category,SEG_P_MAIN,Mainstream,2024,13129.0,,False,8
+Product category,SEG_P_LONO,Low & No-Alc.,2017,678.0,,False,9
+Product category,SEG_P_LONO,Low & No-Alc.,2018,764.0,,False,9
+Product category,SEG_P_LONO,Low & No-Alc.,2019,887.0,,False,9
+Product category,SEG_P_LONO,Low & No-Alc.,2020,828.0,,False,9
+Product category,SEG_P_LONO,Low & No-Alc.,2021,1009.0,,False,9
+Product category,SEG_P_LONO,Low & No-Alc.,2022,1369.0,,False,9
+Product category,SEG_P_LONO,Low & No-Alc.,2023,1580.0,,False,9
+Product category,SEG_P_LONO,Low & No-Alc.,2024,1686.0,,False,9
+Product category,SEG_P_BEY,Beyond Beer (Cider/Seltzer),2017,875.0,,False,10
+Product category,SEG_P_BEY,Beyond Beer (Cider/Seltzer),2018,921.0,,False,10
+Product category,SEG_P_BEY,Beyond Beer (Cider/Seltzer),2019,1031.0,,False,10
+Product category,SEG_P_BEY,Beyond Beer (Cider/Seltzer),2020,907.0,,False,10
+Product category,SEG_P_BEY,Beyond Beer (Cider/Seltzer),2021,1053.0,,False,10
+Product category,SEG_P_BEY,Beyond Beer (Cider/Seltzer),2022,1316.0,,False,10
+Product category,SEG_P_BEY,Beyond Beer (Cider/Seltzer),2023,1410.0,,False,10
+Product category,SEG_P_BEY,Beyond Beer (Cider/Seltzer),2024,1437.0,,False,10
+Product category,SEG_P_TOT,Total,2017,21880.0,,True,12
+Product category,SEG_P_TOT,Total,2018,22470.0,,True,12
+Product category,SEG_P_TOT,Total,2019,23970.0,,True,12
+Product category,SEG_P_TOT,Total,2020,19720.0,,True,12
+Product category,SEG_P_TOT,Total,2021,21940.0,,True,12
+Product category,SEG_P_TOT,Total,2022,26850.0,,True,12
+Product category,SEG_P_TOT,Total,2023,28210.0,,True,12
+Product category,SEG_P_TOT,Total,2024,27640.0,,True,12
+Brand,SEG_B_HEI,Heineken,2017,4639.0,,False,15
+Brand,SEG_B_HEI,Heineken,2018,4898.0,,False,15
+Brand,SEG_B_HEI,Heineken,2019,5417.0,,False,15
+Brand,SEG_B_HEI,Heineken,2020,4575.0,,False,15
+Brand,SEG_B_HEI,Heineken,2021,5244.0,,False,15
+Brand,SEG_B_HEI,Heineken,2022,6605.0,,False,15
+Brand,SEG_B_HEI,Heineken,2023,,NA,False,15
+Brand,SEG_B_HEI,Heineken,2024,,NA,False,15
+Brand,SEG_B_AMS,Amstel,2017,1335.0,,False,16
+Brand,SEG_B_AMS,Amstel,2018,1348.0,,False,16
+Brand,SEG_B_AMS,Amstel,2019,1438.0,,False,16
+Brand,SEG_B_AMS,Amstel,2020,1144.0,,False,16
+Brand,SEG_B_AMS,Amstel,2021,1273.0,,False,16
+Brand,SEG_B_AMS,Amstel,2022,1530.0,,False,16
+Brand,SEG_B_AMS,Amstel,2023,,NA,False,16
+Brand,SEG_B_AMS,Amstel,2024,,NA,False,16
+Brand,SEG_B_DES,Desperados,2017,744.0,,False,17
+Brand,SEG_B_DES,Desperados,2018,809.0,,False,17
+Brand,SEG_B_DES,Desperados,2019,911.0,,False,17
+Brand,SEG_B_DES,Desperados,2020,789.0,,False,17
+Brand,SEG_B_DES,Desperados,2021,900.0,,False,17
+Brand,SEG_B_DES,Desperados,2022,1128.0,,False,17
+Brand,SEG_B_DES,Desperados,2023,,NA,False,17
+Brand,SEG_B_DES,Desperados,2024,,NA,False,17
+Brand,SEG_B_TIG,Tiger,2017,853.0,,False,18
+Brand,SEG_B_TIG,Tiger,2018,921.0,,False,18
+Brand,SEG_B_TIG,Tiger,2019,1031.0,,False,18
+Brand,SEG_B_TIG,Tiger,2020,868.0,,False,18
+Brand,SEG_B_TIG,Tiger,2021,1031.0,,False,18
+Brand,SEG_B_TIG,Tiger,2022,1316.0,,False,18
+Brand,SEG_B_TIG,Tiger,2023,,NA,False,18
+Brand,SEG_B_TIG,Tiger,2024,,NA,False,18
+Brand,SEG_B_OTH,Other brands,2017,14309.0,,False,19
+Brand,SEG_B_OTH,Other brands,2018,14494.0,,False,19
+Brand,SEG_B_OTH,Other brands,2019,15173.0,,False,19
+Brand,SEG_B_OTH,Other brands,2020,12344.0,,False,19
+Brand,SEG_B_OTH,Other brands,2021,13492.0,,False,19
+Brand,SEG_B_OTH,Other brands,2022,16271.0,,False,19
+Brand,SEG_B_OTH,Other brands,2023,,NA,False,19
+Brand,SEG_B_OTH,Other brands,2024,,NA,False,19
+Brand,SEG_B_TOT,Total,2017,21880.0,,True,20
+Brand,SEG_B_TOT,Total,2018,22470.0,,True,20
+Brand,SEG_B_TOT,Total,2019,23970.0,,True,20
+Brand,SEG_B_TOT,Total,2020,19720.0,,True,20
+Brand,SEG_B_TOT,Total,2021,21940.0,,True,20
+Brand,SEG_B_TOT,Total,2022,26850.0,,True,20
+Brand,SEG_B_TOT,Total,2023,28210.0,,True,20
+Brand,SEG_B_TOT,Total,2024,27640.0,,True,20
+Distribution channel,SEG_C_ON,On-Trade,2017,9180.0,,False,23
+Distribution channel,SEG_C_ON,On-Trade,2018,9330.0,,False,23
+Distribution channel,SEG_C_ON,On-Trade,2019,9740.0,,False,23
+Distribution channel,SEG_C_ON,On-Trade,2020,5920.0,,False,23
+Distribution channel,SEG_C_ON,On-Trade,2021,7350.0,,False,23
+Distribution channel,SEG_C_ON,On-Trade,2022,10120.0,,False,23
+Distribution channel,SEG_C_ON,On-Trade,2023,10640.0,,False,23
+Distribution channel,SEG_C_ON,On-Trade,2024,10410.0,,False,23
+Distribution channel,SEG_C_OFF,Off-Trade,2017,10870.0,,False,24
+Distribution channel,SEG_C_OFF,Off-Trade,2018,11180.0,,False,24
+Distribution channel,SEG_C_OFF,Off-Trade,2019,11890.0,,False,24
+Distribution channel,SEG_C_OFF,Off-Trade,2020,12210.0,,False,24
+Distribution channel,SEG_C_OFF,Off-Trade,2021,12470.0,,False,24
+Distribution channel,SEG_C_OFF,Off-Trade,2022,13940.0,,False,24
+Distribution channel,SEG_C_OFF,Off-Trade,2023,14560.0,,False,24
+Distribution channel,SEG_C_OFF,Off-Trade,2024,14250.0,,False,24
+Distribution channel,SEG_C_DIG,eB2B / Digital,2017,120.0,,False,25
+Distribution channel,SEG_C_DIG,eB2B / Digital,2018,210.0,,False,25
+Distribution channel,SEG_C_DIG,eB2B / Digital,2019,380.0,,False,25
+Distribution channel,SEG_C_DIG,eB2B / Digital,2020,640.0,,False,25
+Distribution channel,SEG_C_DIG,eB2B / Digital,2021,930.0,,False,25
+Distribution channel,SEG_C_DIG,eB2B / Digital,2022,1290.0,,False,25
+Distribution channel,SEG_C_DIG,eB2B / Digital,2023,1610.0,,False,25
+Distribution channel,SEG_C_DIG,eB2B / Digital,2024,1820.0,,False,25
+Distribution channel,SEG_C_EXP,Export and Other,2017,1710.0,,False,26
+Distribution channel,SEG_C_EXP,Export and Other,2018,1750.0,,False,26
+Distribution channel,SEG_C_EXP,Export and Other,2019,1960.0,,False,26
+Distribution channel,SEG_C_EXP,Export and Other,2020,950.0,,False,26
+Distribution channel,SEG_C_EXP,Export and Other,2021,1190.0,,False,26
+Distribution channel,SEG_C_EXP,Export and Other,2022,1500.0,,False,26
+Distribution channel,SEG_C_EXP,Export and Other,2023,1400.0,,False,26
+Distribution channel,SEG_C_EXP,Export and Other,2024,1160.0,,False,26
+Distribution channel,SEG_C_TOT,Total,2017,21880.0,,True,27
+Distribution channel,SEG_C_TOT,Total,2018,22470.0,,True,27
+Distribution channel,SEG_C_TOT,Total,2019,23970.0,,True,27
+Distribution channel,SEG_C_TOT,Total,2020,19720.0,,True,27
+Distribution channel,SEG_C_TOT,Total,2021,21940.0,,True,27
+Distribution channel,SEG_C_TOT,Total,2022,26850.0,,True,27
+Distribution channel,SEG_C_TOT,Total,2023,28210.0,,True,27
+Distribution channel,SEG_C_TOT,Total,2024,27640.0,,True,27

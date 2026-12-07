@@ -1,0 +1,41 @@
+﻿region_key,fiscal_year,net_revenue_restated,region
+EU,2017,10296.2,Europe
+EU,2018,10448.8,Europe
+EU,2019,10987.6,Europe
+EU,2020,9347.0,Europe
+EU,2021,9983.0,Europe
+EU,2022,11868.0,Europe
+EU,2023,12582.0,Europe
+EU,2024,12383.0,Europe
+AM,2017,5645.0,Americas
+AM,2018,5820.0,Americas
+AM,2019,6232.0,Americas
+AM,2020,5068.0,Americas
+AM,2021,5770.0,Americas
+AM,2022,7303.0,Americas
+AM,2023,7786.0,Americas
+AM,2024,7850.0,Americas
+AMEE,2017,3881.8,"Africa, Middle East & Eastern Europe"
+AMEE,2018,4000.2,"Africa, Middle East & Eastern Europe"
+AMEE,2019,4281.4,"Africa, Middle East & Eastern Europe"
+AMEE,2020,3313.0,"Africa, Middle East & Eastern Europe"
+AMEE,2021,3883.0,"Africa, Middle East & Eastern Europe"
+AMEE,2022,4564.0,"Africa, Middle East & Eastern Europe"
+AMEE,2023,4232.0,"Africa, Middle East & Eastern Europe"
+AMEE,2024,3593.0,"Africa, Middle East & Eastern Europe"
+APAC,2017,2319.0,Asia-Pacific
+APAC,2018,2472.0,Asia-Pacific
+APAC,2019,2757.0,Asia-Pacific
+APAC,2020,2248.0,Asia-Pacific
+APAC,2021,2589.0,Asia-Pacific
+APAC,2022,3437.0,Asia-Pacific
+APAC,2023,3949.0,Asia-Pacific
+APAC,2024,4146.0,Asia-Pacific
+HO,2017,-262.0,Head Office & Eliminations
+HO,2018,-271.0,Head Office & Eliminations
+HO,2019,-288.0,Head Office & Eliminations
+HO,2020,-256.0,Head Office & Eliminations
+HO,2021,-285.0,Head Office & Eliminations
+HO,2022,-322.0,Head Office & Eliminations
+HO,2023,-339.0,Head Office & Eliminations
+HO,2024,-332.0,Head Office & Eliminations

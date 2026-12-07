@@ -1,0 +1,8 @@
+old_region_code,new_region_key,allocation
+GEO_O_WE,EU,1.0
+GEO_O_CEE,EU,0.6
+GEO_O_CEE,AMEE,0.4
+GEO_O_AME,AMEE,1.0
+GEO_O_AM,AM,1.0
+GEO_O_APAC,APAC,1.0
+GEO_O_HO,HO,1.0
